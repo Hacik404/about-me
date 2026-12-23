@@ -16,6 +16,18 @@
 }
 
 .playing-next {
+    background-color: lawngreen;
+    font-weight: bold;
+
+    padding: 5px 10px 5px 10px;
+    border-radius: 10px;
+    
+    position: absolute;
+    top: 10px;
+    left: 0;
+}
+
+.playing-now {
     background-color: red;
     font-weight: bold;
 
